@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Public site URL: TODO - replace with the real production domain.
+Sitemap: TODO_PUBLIC_DOMAIN/sitemap.xml

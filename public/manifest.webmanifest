@@ -1,0 +1,16 @@
+{
+  "name": "משחק זיכרון",
+  "short_name": "משחק זיכרון",
+  "description": "אתר התדמית והמידע הרשמי של אפליקציית משחק זיכרון.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#17114d",
+  "background_color": "#17114d",
+  "icons": [{
+    "src": "/favicon.png",
+    "sizes": "any",
+    "type": "image/png"
+  }]
+}
